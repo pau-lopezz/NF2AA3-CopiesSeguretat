@@ -1,8 +1,5 @@
 # Còpies de seguretat amb Duplicati
 
-- **Autor:** Pau Lopez · 2n SMX B
-- **Data:** 16/12/2026
-
 ## 1. Introducció
 
 En aquesta pràctica configurem un sistema de còpies de seguretat a Windows 11 amb **Duplicati**. Farem dues còpies dels perfils d'usuari (`C:\Users`): una al segon disc de la màquina i una altra a Google Drive.
